@@ -8,8 +8,28 @@ eleventyExcludeFromCollections:
 ---
 <p class="center">Taught by {{ instructor }}</p>
 
+## Description
+尊敬的中文老师们，
+
+谢谢大家！
+
+Welcome to our AP&reg; Chinese Group! This four-day institute equips AP&reg; Chinese teachers to align instruction with the latest College Board CED for 2027 and beyond. Participants will deepen instructional expertise, strengthen students’ communication and analytical skills to support meaningful real-world problem solving in Chinese.
+
+● Develop (资源优化) – Maximize the efficient use of AP&reg; resources, including AP&reg; Classroom, AP&reg; Community, and adaptable authentic materials, through expert-guided strategies and proven applications.
+
+● Examine (教学法) – Analyze effective pedagogical frameworks, curriculum design, daily planning, and high-impact instructional practices drawn from successful AP&reg; Chinese classrooms.
+
+● Illustrate (个性化主动学习) – Design learner-driven, inquiry-based experiences that cultivate student agency, independence, engagement, and critical research skills.
+
+● Refine (评估系统) – Advance assessment literacy for the revised MCQ and FRQ formats, with emphasis on scoring calibration, actionable feedback, and intentional assessment design.
+
+● Explore (科技) – Leverage AI and emerging technologies to broaden student learning and expand professional networks.
+
+教无定法，贵在得法。 Let’s sharpen our craft and excel together!
+
 ## Schedule 
-### Monday, Day 1
+Coming soon!
+<!-- ### Monday, Day 1
 Introduction to the AP&reg; Program, Foundation of AP&reg;, College Board&reg; Mission and Equity Statements
 
 1. The AP&reg; Chinese Course
@@ -85,4 +105,4 @@ Building an AP&reg; Chinese Language and Culture Program
 
 4. Group Report
     - Group activities on Day 3
-    - Feedbacks and Reflections
+    - Feedbacks and Reflections -->

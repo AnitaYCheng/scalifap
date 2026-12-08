@@ -10,23 +10,21 @@ eleventyExcludeFromCollections:
 <p class="center">Taught by {{ instructor }}</p>
 
 ## Description
-The goal of the AP&reg; Environmental Science course is to provide you with the scientific principles, concepts, and methodologies required to understand the interrelationships of the natural world, to identify and analyze environmental problems both natural and human-made, to evaluate the relative risks associated with these problems, and to examine alternative solutions for resolving and/or preventing them.
+During the APSI we will prioritize everything to make your next years teaching easier. Everything we do for the week will be focused on what you need. It is also easy to modify based on the needs of the group. Teachers are often asked to differentiate. For this reason; I will differentiate for those that need it as well. 
 
-What you will learn:
-- Develop an understanding of the Curriculum and Exam Description (CED) and how to integrate science practices and concepts
-- Review best practices and time management tips
-- Collaborate with fellow teachers
-- Prepare unit plans that incorporate lab activities
-- Develop a syllabus that will align your class to the CED and draft a course calendar that will help you implement your syllabus
+We will focus on the following priorities:
 
-How you will benefit:
-- Gain insight into how to properly utilize AP&reg; Free Response Questions and Rubrics
-- Acquire new materials to teach every major aspect of the course
-- Use a variety of lab content/activities for every major area of the course
-- Gain contacts that can also provide you support to teach the course in the most effective way
+**Planning the course.** Planning is important in order to address the science practices and content for the course. We will work throughout the week to get your course planned for every week. I prioritize working within the constraints of your school calendar. We can make it work. I often ran out of time during my first years teaching the course. We will get your course ready to teach so that you will finish the workshop and not worry about the course for the rest of your summer break. For those of you that need to prepare an audit we will work together so that is ready to submit by the end of the week.
+
+**AP&reg; Classroom.** For those new to AP&reg; Classroom we will explore its features and how to use it. It is a great tool. We will discuss how to build assessments, administer assessments and grade assessments using the platform. We will share the hard learned experiences of how to troubleshoot problems with the platform. For those of you familiar with it we will also go over updates. Most importantly we will address how to navigate academic dishonesty issues.
+
+**Labs and investigations.** Labs don’t have to be expensive. They can be relatively easy to set up while helping students develop the skills and learn the content. Throughout the week we will go over enough labs to cover every unit of the CED. They are affordable. I will provide you a shopping list sorted by stores for the cheapest places to get most of your classroom supplies. I will show you other approaches to evaluate their lab experiences to prioritize the science practices and reduce the amount of time you spend grading. 
+
+Besides these main criteria we will also discuss other important issues in the classroom: differentiating instruction, reducing your workload, navigating difficult topics in the course, and most importantly…finding hope.
 
 ## Schedule
-### Monday, Day 1
+Coming soon!
+<!-- ### Monday, Day 1
 *Units 1, 2, and 3*
 
 8:00-8:15am - Synchronous
@@ -265,4 +263,4 @@ How you will benefit:
 - Planning time/Office Hours
 - [Calendar](https://drive.google.com/file/d/1fE9fuBWTwTYHq8wvc6PBEl7zvodlrLPC/view)
 - [Documents by Unit](https://drive.google.com/drive/folders/1v1zwiznaiWOCPiEDFcIK7Iq8dNi2vd8p?usp=drive_link)
-- [All my files](https://drive.google.com/drive/folders/0B-ahwSbxitySMFg0ek9iRmRhdFk?resourcekey=0-B736k5EoI3Ar9m2hx_CYHw&usp=drive_link) (use w/ caution)
+- [All my files](https://drive.google.com/drive/folders/0B-ahwSbxitySMFg0ek9iRmRhdFk?resourcekey=0-B736k5EoI3Ar9m2hx_CYHw&usp=drive_link) (use w/ caution) -->
