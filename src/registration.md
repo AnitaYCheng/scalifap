@@ -1,5 +1,5 @@
 ---
-title: 2026 registration information
+title: 2027 registration information
 permalink: /registration/
 layout: toc.njk
 description: Registration info for the Southern California AP® summer session, which consists of an intensive online program for both new and experienced AP® instructors in a variety of subjects.

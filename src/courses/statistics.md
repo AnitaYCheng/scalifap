@@ -11,13 +11,13 @@ eleventyExcludeFromCollections:
 
 ## Description
 Welcome to the wonderful world of AP&reg; Statistics! I look forward to working with you and hope that you leave feeling prepared and excited about the opportunity to teach AP&reg; Statistics. During the workshop we will:
-- Discuss the NEW Course and Exam Description for 2026–2027, including topics that are being added and subtracted from the curriculum.
-- Analyze the NEW AP&reg; Statistics exam format, including changes to both the multiple-choice and free-response sections.
+- Discuss the 2026 Course and Exam Description, highlighting topics that are were added and subtracted from the curriculum.
+- Review Free-Response Questions (FRQ) from the 2027 AP&reg; Exam, including Scoring Guidelines, common student errors, and tips for teachers.
 - Practice using various types of technology—Desmos, graphing calculators, and applets—and discuss strategies for in-class and on-exam usage.
-- Demonstrate how to use resources from the College Board, including Progress Checks, AP&reg; Daily videos, the Question Bank, and the Instructional Planning Report.
-- Participate in many classroom-tested activities that illustrate key Learning Objectives from the Course and Exam Description.
-- Highlight important course content using free-response and multiple-choice questions from the AP&reg; Statistics exam. We will also discuss common student errors and how to avoid them.
-- Explore provided resources, including tests, guided notes, projects, articles, pacing guides, and alignments.
+- Demonstrate how to use resources from the College Board, including Progress Checks, the Question Bank, and the Instructional Planning Report.
+- Participate in classroom-tested activities that illustrate key Learning Objectives from the Course and Exam Description.
+- Investigate challenging course content using actual free-response and multiple-choice questions from the AP&reg; Statistics exam.
+- Explore provided resources, including tests, guided notes, lesson plans, activites, projects, pacing guides, and alignments.
 - Discuss other important topics, such as expanding AP&reg; opportunities, the AP&reg; Audit, textbook selection, assessment, and other day-to-day issues.
 - Answer as many questions as possible!
 
@@ -28,29 +28,25 @@ Workshop includes 30 hours of content (2/3 synchronous and 1/3 asynchronous) and
 - Introduction and Opening Activity
 - Course and Exam Description (CED) and Course Planning
 - Unit 1: Exploring One-Variable Data and Collecting Data
-    - Changes to the curriculum
     - Activities
     - Technology Tools
     - Free-Response and Multiple-Choice Questions
 
 ### Tuesday, Day 2
-- AP&reg; Classroom and AP&reg; Daily
+- AP&reg; Classroom
 - Unit 2: Probability, Random Variables, and Sampling Distributions
-    - Changes to the curriculum
     - Activities
     - Technology Tools
     - Free-Response and Multiple-Choice Questions
 - Unit 5: Regression Analysis
-    - Changes to the curriculum
     - Activities
     - Technology Tools
     - Free-Response and Multiple-Choice Questions
 
 ### Wednesday, Day 3
-- Resources for AP&reg; Statistics: Textbook selection, Online resources
+- Resources for AP&reg; Statistics, including textbook selection
 - Projects for AP&reg; Statistics
 - Unit 3: Inference for Categorical Data: Proportions
-    - Changes to the curriculum
     - Activities
     - Technology Tools
     - Free-Response and Multiple-Choice Questions
@@ -60,7 +56,6 @@ Workshop includes 30 hours of content (2/3 synchronous and 1/3 asynchronous) and
 - Expanding AP&reg; Opportunities
 - Strategies for Success on the AP&reg; Exam
 - Unit 4: Inference for Quantitative Data: Means
-    - Changes to the curriculum
     - Activities
     - Technology Tools
     - Free-Response and Multiple-Choice Questions

@@ -23,12 +23,10 @@ The workshop will be structured with many hands-on lessons to help teachers choo
 - Develop an AP® community for support
 
 ## Schedule (Pacific Time)
-8:00-9:30 - Synchronous
-9:30-10:30 - Asynchronous 
-10:30-12:00 - Synchronous
-12:00-1:30 - Lunch/Asynchronous
-1:30-2:00 - Office Hours (for individual or small group consultations)
-2:00-4:00 - Synchronous
+- 8:00-10:30 - Synchronous
+- 10:30-1:00 - Asynchronous and lunch
+- 1:00-3:30 - Synchronous
+- 3:30-4:30 - Office Hours and asynchronous
 
 ### Monday, Day 1
 #### Course and Exam Overview

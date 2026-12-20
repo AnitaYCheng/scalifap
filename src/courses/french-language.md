@@ -30,14 +30,14 @@ eleventyExcludeFromCollections:
 ## Schedule
 ### Monday, Day 1
 #### Introduction
-- The AP® {{ site.currentYear }} exam - general overview / New format for 2026/27 (Synchronous)
-- Components of the AP® {{ site.currentYear }} exam / New format for 2026/27
+- The AP® {{ site.currentYear }} exam - general overview / CED (Synchronous)
+- Components of the AP® {{ site.currentYear }} exam
 - Provide ideas and strategies for the lower-level French classes
 - Problem solving - discussion of challenges in the classroom (Synchronous) 1 hour
 - Textbooks, workbooks and supplemental materials (Synchronous) 30 mins
-- AP® French course exam description / AP&reg; Equity & Access policy (1 hr)
+- AP® French course exam description / AP&reg; Equity & Access policy (30 min)
 - AP® French resources and support
-- Course Framework / Themes/Modes (CED. 3 hrs.)
+- Course Framework / Themes/Modes (CED. 2 hrs)
 - Skills and learning objectives
 - AP® Classroom (2 hrs)
 
@@ -47,13 +47,12 @@ eleventyExcludeFromCollections:
 - Listening/reading and speaking
     - Listening and reading section of the AP® test
     - Strategies for teaching listening and reading (including sample materials) (Synchronous) 1 hr
-    - Using literature for the reading portion of the AP® test
     - Working the speaking portion of the AP® test / Sample exam questions (Asynchronous)
 - {{ site.currentYear }} exam (section 1 portion)
-- AP® Scoring rubric Task 3 and 4
+- AP® Scoring rubric Project and Essay
 
 ### Wednesday, Day 3
-#### Writing/grammar
+#### Project Manual: 4 phases for project development
 - Writing the composition {{ site.currentYear }} / New exam format
 - Strategies for teaching composition development (Synchronous) 1.5 hrs
 - Support materials
@@ -63,11 +62,10 @@ eleventyExcludeFromCollections:
 - AP® Scoring rubrics Task 1 and 2
 
 ### Thursday, Day 4
-- UNIT planning (Group work) (Asynchronous)
+- **UNIT planning (Group work) (Asynchronous)**
 - The use of technology in the AP® curriculum
     - Ideas and projects of utilizing the internet (Synchronous) 2 hrs
     - Support materials (French software)
-    - Games (Trivial Pursuit)
     - Movies and TV 5 (television)
 - Membership in AATF (American Association of Teachers of French)
 - Utilizing Songs and their lyrics in the AP® Curriculum

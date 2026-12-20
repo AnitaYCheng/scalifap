@@ -9,19 +9,39 @@ eleventyExcludeFromCollections:
 ---
 <p class="center">Taught by {{ instructor }}</p>
 
-<!--## Objectives
-- Explore each section of the AP® Spanish Literature and Culture course and exam description, including the Unit Guides, while making connections to the course curricular requirements while reviewing the Syllabus Development Guide.
-- Begin to develop a course plan by unit and topic that incorporates the full scope of the AP&reg; Spanish Literature and Culture course into your school’s {{ site.currentYear }}-{{ site.futureYear }} academic calendar
-- Explore the following resources within your authorized “AP® Spanish Literature and Culture” AP® Classroom: Unit Guides, Topic Questions, Personal Progress Checks, and the AP® Question Bank
-- Examine sample formative and summative assessment items to identify content and skill pairings that are the targets of these assessments; subsequently these may assist teachers to create lesson plans to reinforce content and skill connections
-- Practice applying the Scoring Guidelines from the {{ site.currentYear }} AP® Exam for AP® Spanish Literature and Culture to samples of student and/or teacher practice Free Response Questions
-- Identify student strengths and weakness using data available through AP® Classroom and the Instructional Planning Reports
-- Explore ready-to-use strategies, instructional materials, and pedagogical tools found in AP® Classroom pertinent to the content and skills required for success with your AP® students
-- Learn how to register, use the resources shared in the AP® Teacher Community and develop meaningful connections with participants and the AP® community
-- Receive consultant-made activities and practice sample instructional approaches for prose with "Borges y yo" (Borges, 1960), "Como la vida misma" (Montero, 1982), and for poetry with "Sátira filosófica…" (De la Cruz, 1680s) and "Balada de los dos abuelos" (Guillén, 1934).
-- New AP® teachers will review the AP® Course Audit portal and receive step-by-step guidance to register as an AP® Teacher; in turn your AP® coordinator will be able to authorize your AP® course and your use of your AP® Classroom with students.
-- Select and prepare a “ready-to-use” instructional strategy to be shared with fellow participants on the final day of the APSI. See the “Instructional Approaches” section of the "AP® Spanish Literature and Culture Course and Exam Description” as soon as it is available to you.
-- Activities will be conducted as a whole group, paired or group work to simulate a student perspective, or individual time to allow for teacher processing, research, and preparation for {{ site.currentYear }}-{{ site.futureYear }}.-->
+## 2027 course description
+During this **4-day** online AP&reg; Summer Institute, the following topics will be explored:
+
+**Required Topic 1 - “AP&reg; Spanish Literature and Culture Course and Exam Description, and Course Planning”**
+- Explore sections of the **AP&reg; Spanish Literature and Culture Course and Exam Description**, including the **Required Reading List**, the **Course Themes**, the **Course Skills**,  the **Unit Guides**, while making connections to the course curricular requirements and the Syllabus Development Guide (document that teachers can use when ready to write their own **Course Syllabus** for the **AP&reg; Course Audit** after a few years of experience). 
+- Begin **Course Planning and Pacing** for all 38 required works, using your school’s 2027-28 academic calendar.
+
+**Required Topic 2 - “Access, Opportunities and Readiness”**
+- Share and discuss strategies and tips used at your school to inform students and families about AP&reg; courses offered; also discuss which pre-AP&reg; courses are offered to help prepare students for **AP&reg; Spanish Language and Culture** and **AP&reg; Spanish Literature and Culture**.
+- Review the College Board’s publication **“AP&reg; Toolkit”** for a number of suggestions on how schools and teachers can support their students become **AP&reg; students**. 
+
+**Required Topic 3 - “Strategies and Pedagogical Tools”**
+- Explore consultant-made strategies, instructional materials, and pedagogical tools, with three required readings from the course: **“La casa de Bernarda Alba”**, by Federico García Lorca (prose), **“Sátira filosófica”** [“Hombres necios…”], by Sor Juana Inés de La Cruz, and **“Walking Around”**, by Pablo Neruda (poems).
+- Learn how to register in the online **AP&reg; Community**, how to search, use strategies, tools and resources shared within the **APC**, and develop helpfulful connections within the AP&reg; community.
+- Select and prepare an instructional strategy to be shared with fellow participants on the final day of the APSI. See the “Instructional Approaches” section of the “AP&reg; Spanish Literature and Culture Course and Exam Description (2023 edition)” as soon as it is available to you. You may also find it online.
+
+**Required Topic 4 - “AP Classroom and AP&reg; Daily”**
+- Explore the following resources within the College Board’s **AP&reg; Classroom** for this course: location of **Unit Guides, Topic Questions, Personal Progress Checks, and Question Bank**. NOTE: Teachers new to this course must complete the **AP&reg; Course Audit** prior to receiving authorized use of AP&reg; Classroom with their students. 
+    - For teachers that need help with this step, the morning of the last day of this session will be dedicated to helping new teachers complete this process.
+
+**Required Topic 5 - “Assess and Reflect”**
+- Become familiar with the format of the **AP&reg; Spanish Literature and Culture** exam; learn about the **BlueBook** application, for digital testing of the AP&reg; exam.
+- Practice samples of the **Multiple-Choice Questions**, and practice applying the **Scoring  Guidelines** (from the 2027 operational AP&reg; Spanish Literature and Culture exam) to samples of student and/or teacher practice **Free Response Questions**.
+- Review a sample **Instructional Planning Report** to identify student strengths and
+weakness using data.
+- Participants may share how they use **AP&reg; Classroom data** to reteach concepts and/or
+guide instruction.
+
+**This session will be conducted in Spanish.** 
+
+**Synchronous activities** will be conducted as a group or in Zoom BreakOut Rooms; **asynchronous activities** will give participants time to READ, process, research, and prepare for the 2027-28 academic year.
+
+<!--
 ## Agenda
 ### Monday, Day 1
 - Bienvenida and brief teacher introductions
@@ -75,3 +95,4 @@ eleventyExcludeFromCollections:
 - If group desires to continue in communication, a participant may volunteer to prepare a digital spreadsheet and upload into our Canvas and Google Classroom for access
 - Final words from participants and Angélica
 - College Board evaluation (possibly another for the So. California APSI); despedidas…y GRACIAS 😊
+-->
