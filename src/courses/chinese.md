@@ -27,82 +27,98 @@ Welcome to our AP&reg; Chinese Group! This four-day institute equips AP&reg; Chi
 
 教无定法，贵在得法。 Let’s sharpen our craft and excel together!
 
-## Schedule 
-Coming soon!
-<!-- ### Monday, Day 1
-Introduction to the AP&reg; Program, Foundation of AP&reg;, College Board&reg; Mission and Equity Statements
+## Schedule and syllabus, Pacific time
+While most of the days will be spent in instruction and engaging collaboration, routinized activities (highlighted in bold) are embedded to provide more customized support and group collaboration opportunities.
 
-1. The AP&reg; Chinese Course
-    - Course Description
-        - Functions, Content, Skills, Instructional Strategies
-    - Course Audit
-    - Curricular Requirements
+### Day 0: Warm-up
+1. Complete the Survey: Goal-Setting.
+2. Attend Pre-workshop Social-Hours (the invitation will be emailed to you).
+3. Add your Self-Introduction and share at least one goal.
+4. Read 2027 AP&reg; (CED) and complete the CED Pre-study Guided Questions
 
-2. The AP&reg; Chinese Exam—ACTFL Proficiency Guidelines
-    - Test takers distribution (Standard Group and Total Group including Heritage Learners)
-    - Format and Specifications
-    - Questions and Responses
-    - The Scoring Guidelines
-    - Score Distributions and Implications
+### Monday, Day 1: Understanding 2027 AP&reg; 
+#### Agenda
+1. Welcome!
+2. Identify: Who We Are, Where We Are, and What We Will Achieve
+3. Clarify: AP&reg; Criteria, Resources, and Exam Format
+4. Examine: AP&reg; CED Framework, Skills &amp; Task Types
+5. Discuss: Updates, Challenges, and Solutions
+6. Design: Authentic and Semi-Authentic MCQ Sources
+7.  Develop: Syllabus Development Guide for AP&reg; Audit 2027
 
-3. Resources for AP&reg; Chinese Teachers
-    - AP&reg; Central
-        - AP&reg; Teacher Community: a professional learning network connecting AP&reg; Chinese Language and Culture teachers worldwide.
-    - Course Overview Module for AP&reg; Chinese
+#### Schedule
+- **7:30 - 8:00am - Office hours**
+- 8:00 - 9:15am - AP&reg; Framework
+- 9:15 - 9:30am - Break
+- 9:30 - 10:45am - AP&reg; CED
+- 10:45 - 11:45am - Lunch
+- **11:45 - 12:15pm - Q&As**
+- 12:15 - 1:30pm - 2027 AP&reg; Audit
+- 1:30 - 1:45pm - Break
+- 1:45 - 3:00pm - MCQs
+- **3:00 - 4:00pm - Group Session**
 
-4. Group Activities
-    - Summarize the information in the Course Description Excerpt
-    - Discuss how these components and goals may be implemented in your AP&reg; Chinese course. What might be the barriers, if any?
+### Tuesday, Day 2: Listening, Reading &amp; Writing: Skill Updates and Strategies
+#### Agenda
+1. Refresh: AP&reg; CED Check
+2. Understand: Listening Procedures and Strategies
+3. Illustrate: Reading for Synthesis
+4. Clarify: Writing Scoring Guidelines
+5. Examine: Story Narration Guided Grading- I Do &amp; We Do
+6. Compare: Email Response- Y&#39;all Do &amp; You Do
+7. Brainstorm: Instructional Strategies
 
-### Tuesday, Day 2
-National Standards and The 5C’s Connection to AP&reg; Chinese Curriculum (Part 1)
-1. The Five C’s: Communication, Cultures, Connections, Comparisons, Communities
+#### Schedule
+- **7:30 - 8:00am - Office hours**
+- 8:00 - 9:15am - MCQ Strategies
+- 9:15 - 9:30am - Break
+- 9:30 - 10:45am - Story Narration
+- 10:45 - 11:45am - Lunch
+- **11:45 - 12:15pm - Q&As**
+- 12:15 - 1:30pm - Email Response
+- 1:30 - 1:45pm - Break
+- 1:45 - 3:00pm - Instructional Strategies
+- **3:00 - 4:00pm - Group Session**
 
-2. The three modes of communication
-    - Interpretive Communication
-    - Working with thematic units
-    - Designing learning activities using graphs, maps and audio prompts, such as the listening stimuli in the Multiple Choice questions
+### Wednesday, Day 3: Speaking: Course Project and QnAs
+#### Agenda
+1. Refresh: Common Pitfalls
+2. Brainstorm: Learner-Driven IBL
+3. Investigate: Course Project Walk Through
+4. Examine: Course Project Dos and Don’ts
+5. Evaluate: Q&As and Unrehearsed Communication
+6. Synthesize: FRQ Teaching Focus
+7. Refine: Peer-review and Syllabus Adjustment
 
-3. Using authentic resources and integration of skills
-    - Developing written and listening interpretive communication
-    - Instructional strategies using audio, charts, graphs, articles, literature, in the AP&reg; Chinese Classroom
-
-4. Group Activities
-    - Using the AP&reg; Themes to develop instructional units
-    - Design a lesson plan to teach and enhance skills of Interpretive Communication
-
-### Wednesday, Day 3
-National Standards and The 5C’s Connection to AP&reg; Chinese Curriculum (Part 2)
-
-1. Interpersonal Communication
-    - Developing interpersonal writing skills (email response, text messaging)
-    - Developing interpersonal speaking skills (face-to-face and telephonic conversations)
-
-2. Presentational Communication
-    - Developing presentational writing skills (story narration)
-    - Developing presentational speaking skill (cultural presentation) 
-
-3. Group Activities (Bring your current textbook and supplementary materials)
-    - Members of each group agree on the selection of one typical lesson in a selected textbook
-    - Each group will analyze the selected lesson to identify the presence and absence of features found in the AP&reg; Chinese instructional and assessment requirements
-    - Make recommendations of changes and modifications to the lesson to adapt it to AP&reg; Chinese instructional content and strategies
+#### Schedule
+- **7:30 - 8:00am - Office hours**
+- 8:00 - 9:15am - IBL for Learner-Driven
+- 9:15 - 9:30am - Break
+- 9:30 - 10:45am - Course Project
+- 10:45 - 11:45am - Lunch
+- **11:45 - 12:15pm - Q&As**
+- 12:15 - 1:30pm - Q&As
+- 1:30 - 1:45pm - Break
+- 1:45 - 3:00pm - Syllabus Updates
+- **3:00 - 4:00pm - Group Session**
 
 ### Thursday, Day 4
-Building an AP&reg; Chinese Language and Culture Program
+#### Agenda
+1. Refresh: Passion or Burden
+2. Brainstorm: Effective Methods &amp; Tips to Embed AP&reg; Classroom
+3. Analyze: AP&reg; Classroom &amp; Instructional Reports
+4. Discuss: Formative Assessment and Feedback
+5. Expand Opportunities: Classroom → Program → Global
+6. Present: Best Practices and Strategies
+7. Connect: Teacher Community, Groups, and Professional Network
 
-1. Vertical Articulation of Curriculum: Pre-AP&reg; to AP
-    - World Language and Culture Curriculum Alignment Guide
-
-2. Review ACTFL Proficiency Guidelines
-    - Hallmark characteristics
-    - Integrate the National Standards into the AP&reg; Chinese Curriculum
-    - Implement AP&reg; Themes in AP&reg; Chinese Course
-
-3. Best Practice:
-    - A Lesson Plan of Using AP&reg; Classroom Resources Supported by The College Board&reg;
-    - How to Connect AP&reg; Students to the Real World
-    - Each group chooses a different theme and designs a project-based lesson plan incorporating three modes of communication
-
-4. Group Report
-    - Group activities on Day 3
-    - Feedbacks and Reflections -->
+#### Schedule
+- **7:30 - 8:00am - Office hours**
+- 8:00 - 9:15am - AP&reg; Classroom
+- 9:15 - 9:30am - Break
+- 9:30 - 10:45am - Instructional Reports
+- 10:45 - 11:45am - Lunch
+- **11:45 - 12:15pm - Q&As**
+- 12:15 - 1:30pm - Expanding Opportunities
+- 1:30 - 1:45pm - Break
+- 1:45 - 4:00pm - Best Practice

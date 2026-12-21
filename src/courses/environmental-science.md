@@ -23,8 +23,116 @@ We will focus on the following priorities:
 Besides these main criteria we will also discuss other important issues in the classroom: differentiating instruction, reducing your workload, navigating difficult topics in the course, and most importantly…finding hope.
 
 ## Schedule
-Coming soon!
-<!-- ### Monday, Day 1
+### Monday, Day 1
+- 8:00 - 9:30am (Synchronous)
+    - Course introduction
+    - CED
+    - Background of course
+- 9:30 - 10:30am (Asynchronous)
+    - Review school calendar to start planning course
+    - Review lab activity
+- 10:30 – 11:30am (Synchronous)
+    - Discuss lab activity
+    - Start planning course
+    - Address limits in school calendar
+- 11:30 – 12:00pm (office hours, optional)
+    - Drop in for any questions
+- 12:00 – 12:30pm - Lunch
+- 12:30 - 1:00pm (Asynchronous)
+    - Mark each unit in your school calendar
+    - Review Lab activity
+- 1:00 – 2:00pm (Synchronous)
+    - Discuss lab activity
+    - AP&reg; Classroom
+    - FRQs
+    - Common
+- 2:00 - 3:00pm (Asynchronous)
+    - Practice FRQ 1
+    - Review Lab Activity
+- 3:00 – 4:00pm (Synchronous)
+    - How are FRQs graded
+    - Common errors
+    - FRQ 1
+
+### Tuesday, Day 2
+- 8:00 - 9:30am (Synchronous)
+    - Textbooks
+    - Science Practices
+- 9:30 - 10:30am (Asynchronous)
+    - Review lab activity
+    - Work on pacing guide
+- 10:30 – 11:30am (Synchronous)
+    - Discuss lab activity
+    - Math Skills
+    - AP&reg; Classroom – Progress Checks
+- 11:30 – 12:00pm (office hours, optional)
+    - Drop in for any questions
+- 12:00 – 12:30pm - Lunch
+- 12:30 - 1:00pm (Asynchronous)
+    - Lab activity
+- 1:00 – 2:00pm (Synchronous)
+    - Instructional strategies
+    - Assessment methods
+- 2:00 - 3:00pm (Asynchronous)
+    - Practice FRQ 2
+    - Lab activity - soils
+- 3:00 – 4:00pm (Synchronous)
+    - FRQ 2
+    - Common misconceptions
+
+### Wednesday, Day 3
+- 8:00 - 9:30am (Synchronous)
+    - Case Studies
+    - Global Perspectives
+    - Staying out of trouble
+- 9:30 - 10:30am (Asynchronous)
+    - Review lab activity
+    - Place Content in Pacing Guide
+- 10:30 – 11:30am (Synchronous)
+    - Discuss lab activity
+    - Grouping content for planning
+    - Content as required
+- 11:30 – 12:00pm (office hours, optional)
+    - Drop in for any questions
+- 12:00 – 12:30pm - Lunch
+- 12:30 - 1:00pm (Asynchronous)
+    - Car Exhaust Lab
+- 1:00 – 2:00pm (Synchronous)
+    - Experimental design
+    - How to teach and grade inquiry
+- 2:00 - 3:00pm (Asynchronous)
+    - Practice FRQ 2
+    - Lab activity - soils
+- 3:00 – 4:00pm (Synchronous)
+    - FRQ 3
+    - Common misconceptions
+
+
+### Thursday, Day 4
+- 8:00 - 9:30am (Synchronous)
+    - Geospatial awareness
+    - Student workload
+    - About the Audit
+- 9:30 - 10:30am (Asynchronous)
+    - Lab activity – disease transmission
+    - Pacing guide final steps
+- 10:30 – 11:30am (Synchronous)
+    - Discuss lab activity
+    - Topic exploration using Unit 8
+- 11:30 – 12:00pm (office hours, optional)
+    - Drop in for any questions
+- 12:00 – 12:30pm - Lunch
+- 12:30 - 1:00pm (Asynchronous)
+    - Lab activity
+- 1:00 – 2:00pm (Synchronous)
+    - Ecotourism meets neocolonization
+- 2:00 - 3:00pm (Asynchronous)
+    - Finish up audit or bonus lab
+- 3:00 – 4:00pm (Synchronous)
+    - Science Practice 7
+
+<!-- 2026 
+### Monday, Day 1
 *Units 1, 2, and 3*
 
 8:00-8:15am - Synchronous
